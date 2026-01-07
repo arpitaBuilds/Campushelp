@@ -1,0 +1,76 @@
+{
+  "admission": {
+    "keywords": ["admission", "apply", "eligibility", "cutoff", "documents"],
+    "answer": "Admissions start in June. Students must meet eligibility criteria and submit documents like marksheets, ID proof, and admission form."
+  },
+
+  "exam": {
+    "keywords": ["exam", "schedule", "timetable", "semester", "internal"],
+    "answer": "Semester exams are conducted in November and April. Internal assessments are held before final exams."
+  },
+
+  "fees": {
+    "keywords": ["fees", "payment", "tuition", "installment", "refund"],
+    "answer": "Fees can be paid online via student portal. Installment and refund policies are available in the fee section."
+  },
+
+  "hostel": {
+    "keywords": ["hostel", "accommodation", "room", "mess"],
+    "answer": "Hostel facilities are available for both boys and girls. Mess and room allotment details are shared after admission."
+  },
+
+  "scholarship": {
+    "keywords": ["scholarship", "financial aid", "government scheme"],
+    "answer": "Various government and private scholarships are available. Students must apply through the scholarship portal."
+  },
+
+  "attendance": {
+    "keywords": ["attendance", "percentage", "shortage"],
+    "answer": "Minimum 75% attendance is mandatory to appear for semester exams."
+  },
+
+  "library": {
+    "keywords": ["library", "books", "issue", "return", "fine"],
+    "answer": "Library is open from 9 AM to 6 PM. Books can be issued for 14 days. Late returns attract fines."
+  },
+
+  "results": {
+    "keywords": ["result", "marks", "grade", "sgpa", "cgpa"],
+    "answer": "Results are published on the college portal. Students can view SGPA and CGPA online."
+  },
+
+  "placement": {
+    "keywords": ["placement", "company", "internship", "package"],
+    "answer": "The placement cell provides internship and placement opportunities with reputed companies."
+  },
+
+  "id_card": {
+    "keywords": ["id card", "identity", "lost id"],
+    "answer": "Student ID cards are issued after admission. In case of loss, apply for a duplicate ID card."
+  },
+
+  "bonafide": {
+    "keywords": ["bonafide", "certificate", "letter"],
+    "answer": "Bonafide certificates can be requested through the college office or online portal."
+  },
+
+  "transport": {
+    "keywords": ["bus", "transport", "travel"],
+    "answer": "College bus facilities are available on selected routes. Bus passes are issued at the transport office."
+  },
+
+  "events": {
+    "keywords": ["event", "fest", "cultural", "technical"],
+    "answer": "The college organizes annual cultural and technical fests along with workshops and seminars."
+  },
+
+  "canteen": {
+    "keywords": ["canteen", "food", "mess"],
+    "answer": "The canteen provides hygienic and affordable food for students and staff."
+  },
+
+  "contact": {
+    "keywords": ["contact", "phone", "email", "office"],
+    "answer": "For further queries, contact the college office during working hours or email the administration."
+  }
+}
